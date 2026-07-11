@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🎣 Fishing Tycoon - Advanced Edition</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-wrapper">
+        <!-- Header -->
+        <header class="game-header">
+            <h1>🎣 Fishing Tycoon</h1>
+            <div class="header-stats">
+                <div class="stat-item">
+                    <span class="label">Level:</span>
+                    <span id="level" class="value">1</span>
+                </div>
+                <div class="stat-item">
+                    <span class="label">Fish:</span>
+                    <span id="fishCaught" class="value">0</span>
+                </div>
+                <div class="stat-item">
+                    <span class="label">💰 Money:</span>
+                    <span id="money" class="value">$0</span>
+                </div>
+                <div class="stat-item">
+                    <span class="label">Score:</span>
+                    <span id="score" class="value">0</span>
+                </div>
+                <div class="stat-item">
+                    <span class="label">Streak:</span>
+                    <span id="streak" class="value">0</span>
+                </div>
+            </div>
+        </header>
+
+        <!-- Main Game Container -->
+        <div class="game-container">
+            <!-- Canvas for Game -->
+            <div class="canvas-wrapper">
+                <canvas id="gameCanvas"></canvas>
+                <div id="message" class="game-message"></div>
+            </div>
+
+            <!-- Sidebar with Upgrades and Info -->
+            <aside class="sidebar">
+                <div class="sidebar-section">
+                    <h2>Best Fish Caught</h2>
+                    <div id="bestFishDisplay" class="best-fish">
+                        <p>None yet</p>
+                    </div>
+                </div>
+
+                <div class="sidebar-section">
+                    <h2>🎯 Upgrades</h2>
+                    <button id="toggleUpgrades" class="toggle-button">Show Upgrades</button>
+                </div>
+
+                <div id="upgradesPanel" class="upgrades-panel hidden">
+                    <div class="upgrade-item" data-upgrade="rod">
+                        <div class="upgrade-header">
+                            <span class="upgrade-name">🎣 Better Rod</span>
+                            <span class="upgrade-level">Lv. <span class="level">1</span>/10</span>
+                        </div>
+                        <p class="upgrade-desc">+4% catch rate per level</p>
+                        <div class="upgrade-bar">
+                            <div class="progress-bar"><div class="progress"></div></div>
+                            <span class="cost">$<span class="cost-value">100</span></span>
+                        </div>
+                        <button class="buy-button" data-upgrade="rod">Buy</button>
+                    </div>
+
+                    <div class="upgrade-item" data-upgrade="bait">
+                        <div class="upgrade-header">
+                            <span class="upgrade-name">🪱 Premium Bait</span>
+                            <span class="upgrade-level">Lv. <span class="level">1</span>/10</span>
+                        </div>
+                        <p class="upgrade-desc">Better fish + 10% reward bonus</p>
+                        <div class="upgrade-bar">
+                            <div class="progress-bar"><div class="progress"></div></div>
+                            <span class="cost">$<span class="cost-value">150</span></span>
+                        </div>
+                        <button class="buy-button" data-upgrade="bait">Buy</button>
+                    </div>
+
+                    <div class="upgrade-item" data-upgrade="reel">
+                        <div class="upgrade-header">
+                            <span class="upgrade-name">⚙️ Faster Reel</span>
+                            <span class="upgrade-level">Lv. <span class="level">1</span>/10</span>
+                        </div>
+                        <p class="upgrade-desc">Reel in 10% faster per level</p>
+                        <div class="upgrade-bar">
+                            <div class="progress-bar"><div class="progress"></div></div>
+                            <span class="cost">$<span class="cost-value">120</span></span>
+                        </div>
+                        <button class="buy-button" data-upgrade="reel">Buy</button>
+                    </div>
+
+                    <div class="upgrade-item" data-upgrade="line">
+                        <div class="upgrade-header">
+                            <span class="upgrade-name">🧵 Stronger Line</span>
+                            <span class="upgrade-level">Lv. <span class="level">1</span>/10</span>
+                        </div>
+                        <p class="upgrade-desc">-3% line break chance per level</p>
+                        <div class="upgrade-bar">
+                            <div class="progress-bar"><div class="progress"></div></div>
+                            <span class="cost">$<span class="cost-value">180</span></span>
+                        </div>
+                        <button class="buy-button" data-upgrade="line">Buy</button>
+                    </div>
+
+                    <div class="upgrade-item" data-upgrade="boat">
+                        <div class="upgrade-header">
+                            <span class="upgrade-name">🚤 Upgrade Boat</span>
+                            <span class="upgrade-level">Lv. <span class="level">1</span>/10</span>
+                        </div>
+                        <p class="upgrade-desc">Better fishing waters + 15% rewards</p>
+                        <div class="upgrade-bar">
+                            <div class="progress-bar"><div class="progress"></div></div>
+                            <span class="cost">$<span class="cost-value">250</span></span>
+                        </div>
+                        <button class="buy-button" data-upgrade="boat">Buy</button>
+                    </div>
+                </div>
+
+                <div class="sidebar-section">
+                    <p class="tip">💡 Press <strong>M</strong> to toggle sound</p>
+                </div>
+            </aside>
+        </div>
+
+        <!-- Footer Info -->
+        <footer class="game-footer">
+            <p>Click to cast • Wait for a bite • Click to reel in • Earn money • Buy upgrades</p>
+        </footer>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>

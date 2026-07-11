@@ -5,16 +5,16 @@ A fully-featured fishing game built with vanilla JavaScript and HTML5 Canvas! Ex
 ## 🎮 How to Play
 
 1. **Open `index.html`** in your web browser
-2. **Move your mouse** to position your fishing rod
-3. **Click to cast** your line into the water
-4. **Wait for a fish** to bite (they'll swim near your hook)
-5. **Click to reel in** the fish and earn points!
+2. **Click on the water** to cast your line
+3. **Wait for a fish** to bite (they'll swim near your hook)
+4. **Click repeatedly** to reel in the fish
+5. **Earn money** from your catches
 6. **Buy upgrades** to improve your fishing abilities
 7. **Press M** to toggle sound effects on/off
 
 ## ✨ Game Features
 
-### 🐟 7 Different Fish Types
+### 🟠 7 Different Fish Types
 Each with unique characteristics, rarity, and value:
 - **Minnow** (5 pts) - Very common, small
 - **Common Fish** (15 pts) - Frequent catches
@@ -144,12 +144,12 @@ Some ideas for expanding the game:
 - 🏆 Leaderboard system
 - 🎒 Fishing equipment customization
 - ✨ Special power-ups and rare events
-- 🏪 Fishing shop with cosmetics
+- 🪝 Fishing shop with cosmetics
 - 🎯 Daily quests and challenges
 - 📱 Mobile touch controls optimization
 - 🌐 Cloud save system
 
-## 🐛 Troubleshooting
+## 🛠 Troubleshooting
 
 **Sound not working?**
 - Check browser volume settings
@@ -166,7 +166,7 @@ Some ideas for expanding the game:
 - Upgrade your rod for higher catch rate
 - Be patient - better fish are harder to catch!
 
-## 📝 License
+## 📄 License
 
 Free to use and modify for personal or commercial projects!
 
